@@ -126,10 +126,6 @@ docker run -it -p 8501:8501 \
 
 ---
 
-## 🖼️ Application Preview
-
-![Voice Assistant Preview](./VoiceAssistantchatGPT.png)
-
 ---
 
 ## 🎯 Use Cases
