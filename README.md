@@ -1,9 +1,3 @@
-Nice project 🔥 This is already strong — I’ll **rechange it into a polished, senior-level GitHub README** that’s clear, professional, and portfolio-ready, without changing the actual functionality or tech choices.
-
-Here’s the **refined `README.md`** 👇
-
----
-
 # 🎙️ ChatGPT Voice Assistant 🌍
 
 ### Multilingual AI Voice Assistant
